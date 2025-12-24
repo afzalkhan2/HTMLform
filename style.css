@@ -1,0 +1,22 @@
+*{
+
+    margin:0px;
+    padding:0px;
+    box-sizing: border-box;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+}
+.logo{
+
+    display:flex;
+    justify-content: center;
+    padding:1rem;
+    padding:1rem;
+}
+table {
+
+    border:2px solid black;
+    width:500px;
+    
+}
+
+
